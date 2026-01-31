@@ -512,7 +512,7 @@ body {
   color: var(--secondary);
 }
 
-/* Brands Grid Section */
+/* Brands Section */
 .brands-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -597,6 +597,11 @@ body {
     width: 60px;
   }
 
+  .hero-section {
+    height: 70vh;
+    min-height: 500px;
+  }
+
   .brands-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
@@ -646,8 +651,8 @@ body {
   }
 
   .hero-section {
-    height: 100vh;
-    min-height: 500px;
+    height: 60vh;
+    min-height: 450px;
   }
 
   .slide-content {
@@ -706,6 +711,15 @@ body {
     padding: 1.5rem;
   }
 
+  /* About Section */
+  .col-lg-6.order-1 {
+    order: 2 !important;
+  }
+
+  .col-lg-6.order-2 {
+    order: 1 !important;
+  }
+
   .about-title {
     font-size: 1.5rem;
     text-align: center;
@@ -749,7 +763,8 @@ body {
   }
 
   .hero-section {
-    min-height: 450px;
+    height: 55vh;
+    min-height: 400px;
   }
 
   .slide-content {
@@ -837,7 +852,8 @@ body {
   }
 
   .hero-section {
-    min-height: 400px;
+    height: 50vh;
+    min-height: 380px;
   }
 
   .slide-title {
@@ -882,5 +898,10 @@ body {
   .navbar-toggler {
     padding: 0.3rem;
     font-size: 1rem;
+  }
+
+  .hero-section {
+    height: 50vh;
+    min-height: 360px;
   }
 }
